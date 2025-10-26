@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Projects</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(135deg, #8B5CF6 0%, #3B82F6 50%, #EC4899 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        .container {
+            text-align: center;
+            color: white;
+        }
+        
+        .title {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 50px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .task-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 20px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .task-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .task-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .task-description {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .btn-task {
+            background: linear-gradient(135deg, #EC4899, #F97316);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+        
+        .btn-task:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(236, 72, 153, 0.4);
+            color: white;
+        }
+        
+        .row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .col-md-6 {
+            flex: 0 0 45%;
+            max-width: 45%;
+        }
+        
+        @media (max-width: 768px) {
+            .col-md-6 {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+            
+            .task-card {
+                margin: 10px;
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Task Projects</h1>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="task-card">
+                    <h2 class="task-title">Quiz Interface</h2>
+                    <p class="task-description">
+                        A responsive quiz interface with dark theme, random question selection, 
+                        and interactive pie chart results. Features 5 randomly selected questions 
+                        from a pool of 10 questions.
+                    </p>
+                    <a href="quiz.html" class="btn-task">View Quiz</a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="task-card">
+                    <h2 class="task-title">Landing Page</h2>
+                    <p class="task-description">
+                        A modern landing page with purple gradient theme, hero section, 
+                        features showcase, testimonials, and comprehensive footer. 
+                        Fully responsive design with smooth animations.
+                    </p>
+                    <a href="landing-page.html" class="btn-task">View Landing Page</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
